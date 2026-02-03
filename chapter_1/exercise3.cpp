@@ -12,7 +12,7 @@ int main(int argc, char* argv[])
 {
 	// Initialization
 	double array1[3] = {5.0, 1.0, 2.0};
-	double array2[3] = {5.0, 1.0, 2.0};
+	double array2[3] = {2.0, 1.0, 5.0};
 	double result = 0.0;
 
 	// Printing
@@ -31,13 +31,23 @@ int main(int argc, char* argv[])
 	}
 
 	// Result printing 
-	std::cout << "\nThe result of fot product: " << result << std::endl;
+	std::cout << "\nThe result of dot product: " << result << std::endl;
 	std::cout << "\n";
 
 	// Euclidian norm of array 1
 	double sum1 = 0;
 	double sum2 = 0;
 	for (int i = 0; i < 3; i++) {
+		sum1 += array1[i] * array1[i];
+		sum2 += array2[i] * array2[i];
+	}
+
+	double norm1 = sqrt(sum1);
+	double norm2 = sqrt(sum2);
+
+	// Result of the Euclidian norm
+	std::cout << "Norm of array 1 : " << norm1 << std::endl;
+	std::cout << "Norm of array 2 : " << norm2 << std::endl;
 
 	return 0;
 }
